@@ -1,0 +1,356 @@
+body {
+  margin: 0;
+  background-color: #f4f4f9;
+  box-sizing: border-box;
+}
+
+/* Header */
+.header {
+  display: flex;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  background-color: #095488;
+  height: 75px;
+  border-bottom: 4px rgb(220, 220, 220) solid;
+  z-index: 9999;
+}
+
+.logo-BPS {
+  width: 70px;
+  height: 70px;
+  margin: 5px 0 0 12px;
+}
+
+.judulweb {
+  color: white;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: bold;
+  font-size: 30px;
+  text-align: center;
+  padding: 20px;
+  padding-left: 5px;
+  font-style: oblique;
+}
+
+.menu {
+  margin-left: auto;
+  justify-content: flex-end;
+  margin-right: 30px;
+  display: flex;
+  align-items: center;
+}
+
+.menu a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+  padding: 20px 5px;
+  font-size: 20px;
+}
+
+.menu .active {
+  color: black;
+  background-color: #cccccc;
+  border: 1px rgba(9, 17, 92, 0.2) solid;
+  box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.3);
+  border-radius: 10%;
+}
+
+.menu a::after {
+  content: "";
+  display: block;
+  border-bottom: 4px solid rgb(5, 0, 101);
+  transform: scaleX(0);
+  transition: 0.4s linear;
+}
+
+.menu a:hover {
+  color: black;
+  background-color: #cccccc;
+  transition: 0.4s linear;
+}
+
+.menu a:hover::after {
+  transform: scaleX(0.5);
+}
+
+/* MAIN */
+main {
+  padding-top: 100px;
+}
+
+.utama {
+  margin: 20px auto;
+  width: 60%;
+}
+
+/* PAGE06A - TABEL */
+.judul-pub {
+  text-align: center;
+}
+
+.publikasi table,
+.publikasi th,
+.publikasi td {
+  box-sizing: border-box;
+  border: 1px solid black;
+}
+
+.publikasi th,
+.publikasi td {
+  padding: 0.5em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+table.publikasi {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.publikasi th {
+  background-color: #095488;
+  color: white;
+  font-weight: bold;
+}
+
+img {
+  margin: 4px;
+}
+
+a {
+  text-decoration: none;
+}
+
+.publikasi tr:nth-child(even) {
+  background-color: rgb(167, 241, 252);
+}
+
+/* Page09A - pencarian */
+.search-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#pencarian {
+  display: flex;
+  align-items: center;
+  border-radius: 25px;
+  background-color: white;
+  width: 800px;
+  position: relative;
+}
+
+#pencarian input {
+  border: 1px solid #ccc;
+  font-size: 16px;
+  border-radius: 20px;
+  outline: none;
+  width: 100%;
+  height: 30px;
+}
+
+#pencarian button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin-left: -45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#suggestions-box {
+  width: 100%;
+  background-color: rgb(255, 255, 255);
+  border: 1px black;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);    
+}
+
+/* PAGE06C - PESAN ERROR */
+#kotak-pesan {
+  width: 100%;
+  background-color: #ffe5db;
+  padding: 10px;
+  border: 1px #fc0000 solid;
+  margin-bottom: 30px;
+  display: none;
+  border-radius: 5px;
+}
+#pesanError {
+  line-height: 1.2;
+  color: red;
+}
+
+/* PAGE06C-FORM */
+.judul-form {
+  text-align: center;
+}
+
+.my-form {
+  width: 100%;
+  background-color: rgb(242, 242, 242);
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.flex-container {
+  display: flex;
+  flex-direction: column;
+  max-width: 800px;
+}
+
+.form-group {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px;
+  align-items: center;
+  font-weight: bold;
+}
+
+input[type="number"],
+input[type="text"],
+input[type="date"],
+input[type="file"] {
+  width: 65%;
+  max-width: 100%;
+  border: 1px solid black;
+  padding: 6px;
+  border-radius: 5px;
+}
+
+button.submit {
+  width: 70px;
+  height: 35px;
+  background-color: #095488;
+  color: white;
+  border: 1px white solid;
+}
+.submit:hover {
+  background-color: rgb(17, 87, 252);
+  cursor: pointer;
+}
+
+/* PAGE09E-FORM */
+#nomorEdit {
+  background-color: rgb(116, 226, 94);
+}
+
+.form-group2 {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  margin: 5px;
+}
+
+#sampul_lama {
+  padding-left: 160px;
+}
+
+/* PAGE06E - GALERI KEGIATAN */
+.container-galeri {
+  width: 600px;
+  background-color: rgb(242, 242, 242);
+  box-shadow: 6px 5px 25px rgba(0, 0, 0, 0.3);
+  margin: 20px auto;
+  border: 4px rgb(181, 181, 181) solid;
+}
+
+.container-galeri img {
+  line-height: 0;
+  margin: 0;
+}
+
+.galeri-preview {
+  width: auto;
+  height: 400px;
+}
+
+.galeri-thumbnail {
+  width: 600px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.galeri-thumbnail img {
+  box-sizing: border-box;
+  width: 200px;
+  border: 2px rgb(255, 255, 255) solid;
+}
+.galeri-thumbnail img:hover {
+  opacity: 0.5;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  background-color: rgb(45, 45, 45);
+  text-align: center;
+  color: white;
+  margin: 0;
+  padding: 6px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin-top: 300px;
+}
+
+footer p {
+  margin-bottom: 0;
+}
+
+address a {
+  text-decoration: none;
+  color: white;
+}
+
+/* FOOTER TAMBAHAN */
+iframe {
+  margin-top: 10px;
+  height: 150px;
+}
+
+.footer-jateng {
+  display: flex;
+}
+
+.jateng-alamat {
+  display: flex;
+  align-items: center;
+}
+
+.jateng-alamat p {
+  font-size: 15px;
+  margin: 0 10px;
+  text-align: left;
+}
+
+.jateng-identitas {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.jateng-akhlak img {
+  width: 100x;
+  height: 70px;
+  border-radius: 4%;
+}
+
+.jateng-sosmed {
+  display: flex;
+  flex-direction: row;
+}
+
+.jateng-sosmed img {
+  width: 40px;
+  height: 50px;
+}
